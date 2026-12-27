@@ -22,7 +22,7 @@ Enable business stakeholders to monitor sales and profitability at a glance, com
   - `OrderBreakdown` (8,047 rows): Line-item metrics (`Order ID`, `Product Name`, `Category`, `Sub-Category`, `Sales`, `Profit`, `Quantity`, `Discount`).
 - **Relationship**: One-to-many (`1:*`) join on `Order ID`.
 
-[Images/data_model.png]
+<img src="Images/data_model.png" alt="Data Model" width="100%" />
 
 ## Key Performance Indicators (KPIs)
 - **Total Sales**: 2.35M (`2,348,482`)
