@@ -5,10 +5,10 @@ An interactive end-to-end Power BI dashboard built to analyze sales performance,
 ## Dashboard Preview
 
 ### 1. Executive Sales Overview
-[images/dashboard_overview.png]
+[Images/dashboard_overview.png]
 
 ### 2. Interactive Root-Cause Analysis (Decomposition Tree)
-[images/decomposition_tree.png]
+[Images/demo.gif]
 
 ## Business Objective
 Enable stakeholders to monitor overall sales and profit health, compare performance across customer segments, shipping modes, and regions, and drill down into key revenue drivers without manual spreadsheet reporting.
