@@ -5,13 +5,13 @@ An interactive end-to-end Power BI dashboard analyzing 4 years of European retai
 ## Dashboard Preview
 
 ### 1. Executive Sales Overview
-<img src="Images/decomposition_tree.png" width="100%" />
+<img src="Images/dashboard_overview.png" width="100%" />
 
 ### 2. Interactive Root-Cause Analysis (Decomposition Tree)
-[Images/decomposition_tree.png]
+<img src="Images/decomposition_tree.png" width="100%" />
 
 ### 3. Interactive Demo
-[Images/demo.gif]
+<img src="Images/demo.gif" width="100%" />
 
 ## Business Objective
 Enable business stakeholders to monitor sales and profitability at a glance, compare performance across customer segments, shipping modes, and regions, and perform self-service root-cause drill-downs without manual spreadsheet reporting.
