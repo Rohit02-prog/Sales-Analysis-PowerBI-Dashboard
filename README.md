@@ -5,7 +5,7 @@ An interactive end-to-end Power BI dashboard analyzing 4 years of European retai
 ## Dashboard Preview
 
 ### 1. Executive Sales Overview
-Images/dashboard_overview.png
+[Images/dashboard_overview.png]
 
 ### 2. Interactive Root-Cause Analysis (Decomposition Tree)
 [Images/decomposition_tree.png]
